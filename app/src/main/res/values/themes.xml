@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.MediaNotesApp" parent="Theme.Material3.Dark">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">#BB86FC</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+</resources>
